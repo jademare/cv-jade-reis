@@ -134,6 +134,11 @@
   .about p{font-size:16px;color:#12365f;margin:0 0 14px}
   .about p b{color:var(--navy);font-weight:600}
   .about .lead{font-size:18px;color:var(--navy);font-weight:500;line-height:1.55}
+  .about .hoje-h{margin:0 0 4px}
+  .about .hoje{list-style:none;margin:0 0 14px;padding:0}
+  .about .hoje li{position:relative;padding-left:18px;font-size:16px;color:#12365f;margin:6px 0;line-height:1.55}
+  .about .hoje li::before{content:"";position:absolute;left:3px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--coral)}
+  .about .hoje li b{color:var(--navy);font-weight:600}
   .about .triangulo{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
   .about .triangulo .t{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--sec);font-weight:500}
 
@@ -220,6 +225,7 @@
       .wrap{padding:0 4px}
       /* about */
       .about p{margin:0 0 8px}
+      .about .hoje li{margin:3px 0;padding-left:14px;line-height:1.4}
       .about .triangulo{margin-top:8px;gap:5px}
       .about .triangulo .t{padding:2px 8px}
       /* experiencia timeline */
@@ -274,7 +280,7 @@
       </div>
       <div class="text">
         <h1>Jade Reis</h1>
-        <p class="role">Data &amp; AI Product Manager · Estratégia de Dados · Analytics · Gestão de Produtos</p>
+        <p class="role">Data &amp; AI Product Manager · Estratégia de Dados &amp; Analytics · Governança de IA · Gestão de Produtos</p>
         <p class="tagline">Fundadora @ Maré Consultoria · Ex-Head de Transformação Digital @ Greenpeace Brasil</p>
         <div class="chip-line">
           <a class="chip" href="mailto:jade@mareconsult.pro"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#D63F28" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>jade@mareconsult.pro</a>
@@ -292,12 +298,18 @@
       <div class="title-accent"></div>
       <p class="lead">Sou <b>data &amp; AI product manager</b> e fundadora da <b>Maré Consultoria</b>, onde ajudo empresas e organizações a conectar <b>dados, pessoas e processos</b>.</p>
       <p>Meu critério é direto: informação vira decisão quando os dados estão limpos, o time alinhado e o produto pensado pra quem usa. Na prática, isso significa <b>estratégia de dados</b>, <b>analytics</b> e <b>gestão de produto</b> – e, quando a conversa é o gargalo, <b>facilitação</b>.</p>
+      <p class="hoje-h"><b>Hoje:</b></p>
+      <ul class="hoje">
+        <li>construo com a <b>ASK-AR</b> o <b>painel e as análises de mobilidade urbana do Censo 2022</b> no projeto <b>VamoJuntas!</b></li>
+        <li>publiquei a análise <a href="https://mareconsult.pro/estudos/seguranca-modelos-de-ia/"><b>"Quem avalia a segurança de modelos de IA?"</b></a>, leitura crítica do que a Anthropic, o AISI britânico e o METR medem e do PL 2338 (dez/2026)</li>
+        <li>dou oficinas de jornalismo de dados: <b>bootcamp de R da Abraji</b> (2025 e 2026) e oficina no <b>Curso Pública de Jornalismo</b> (2026)</li>
+      </ul>
       <p class="i18n-inline">Passei <b>quase 7 anos no Greenpeace Brasil</b>, onde fui <b>convidada pela Diretora Executiva</b> a criar do zero a área de <b>Transformação Digital (Data &amp; CRM)</b> e a liderei por quase 3 anos. Construí um time de 5 profissionais sêniores, lancei o primeiro Executive Dashboard da organização e participei do Technology Council do Greenpeace Internacional. Antes, jornalista (UNESP) com passagem por Tecnoblog e OneDayTesting. Sou instrutora certificada <b>tidyverse</b> pela RStudio/Posit e co-organizadora da comunidade <b>R-Ladies São Paulo</b>.</p>
       
       <p>Minha trajetória: <b>jornalismo (UNESP)</b> → <b>campanhas digitais</b> → <b>dados &amp; analytics</b> → <b>liderança de produtos e dados</b>.</p>
       <p>Vivo em <b>São Paulo</b>, trabalho remoto com times no mundo todo (<b>PT/EN</b>). Aberta a oportunidades sêniores em <b>Dados, IA e Produto</b> – e a projetos de consultoria pela Maré. Se o seu desafio envolve dados, produto ou conversas difíceis, me chama.</p>
       <div class="triangulo" id="about-tags">
-        <span class="t">Product Management</span><span class="t">Data Strategy</span><span class="t">Analytics</span><span class="t">SQL</span><span class="t">Python</span><span class="t">dbt</span><span class="t">GCP</span><span class="t">Agentes de IA</span><span class="t">OKRs</span><span class="t">Facilitação</span><span class="t">LGPD</span>
+        <span class="t">Product Management</span><span class="t">Data Strategy</span><span class="t">Analytics</span><span class="t">AI Product Management</span><span class="t">Team Leadership</span><span class="t">Governança de IA</span><span class="t">SQL</span><span class="t">Python</span><span class="t">dbt</span><span class="t">GCP</span><span class="t">Fluxos com agentes de IA</span><span class="t">OKRs</span><span class="t">Facilitação</span><span class="t">LGPD</span>
       </div>
     </section>
 
@@ -313,9 +325,15 @@
           <p>Consultoria na interseção entre <b>pessoas, dados e processos</b> – <b>dados e inteligência coletiva</b>. Ajudamos empresas e organizações a <b>reduzir fricção, conectar times e transformar informação em decisões com impacto</b>. Nossa assinatura: trabalhar <b>estrutura, dados e cultura</b> ao mesmo tempo, porque separados, nenhum dos três se sustenta.</p>
           <p><b>Três frentes integradas</b> – mais potentes juntas, disponíveis separadas:</p>
           <ul class="i18n-inline">
-            <li><b>Conexão entre dados e pessoas</b>: dado só vale quando vira informação entendida e chega a quem decide – e agora, quem desenha o que os agentes de IA decidem. Produtos de dados, governança, diagnóstico e maturidade, letramento.</li>
+            <li><b>Conexão entre dados e pessoas</b>: dado só vale quando vira informação entendida e chega a quem decide – e agora, quem desenha o que os agentes de IA decidem. Produtos de dados, governança, diagnóstico e maturidade, desenho e revisão de fluxos com agentes de IA, diretrizes e ética de IA, letramento.</li>
             <li><b>Facilitação de conversas</b>: reunião boa avança para a decisão. Desenho conversas que terminam com decisão, dono e prazo – e o que vem depois da mudança. Planejamento, oficinas de decisão, alinhamento de stakeholders.</li>
             <li><b>Gestão de projetos e produtos</b>: escopo que anda, entrega que se realiza. Pesquisa de audiência, roadmap e priorização de OKRs, gestão completa de projetos e apoio ao desenvolvimento de times.</li>
+          </ul>
+          <p><b>Projetos:</b></p>
+          <ul>
+            <li><b>Painel e análises de mobilidade urbana do Censo 2022</b> no projeto VamoJuntas!, com a ASK-AR</li>
+            <li><b>Análise "Quem avalia a segurança de modelos de IA?"</b>: leitura crítica de três avaliações públicas de segurança (Anthropic, AISI britânico, METR) e do PL 2338</li>
+            <li><b>Oficinas de jornalismo de dados</b>: bootcamp de R no congresso da Abraji (2025 e 2026) e oficina no Curso Pública de Jornalismo da Agência Pública (2026)</li>
           </ul>
           
         </article>
@@ -339,7 +357,7 @@
             <li><b>Identifiquei e corrigi erros de cálculo nos KPIs de Fundraising (Salesforce)</b>, melhorando a precisão das avaliações de lead – levou a estratégias mais fortes</li>
             <li><b>Desenvolvimento de pessoas</b>: objetivos pessoais alinhados aos OKRs, planos de desenvolvimento e conversas de feedback</li>
             <li><b>DPO por 1,5 ano</b> (roadmap LGPD consolidado, depois repassado ao jurídico) e <b>3 propostas de financiamento internacional</b> aprovadas</li>
-            <li>Participei do <b>Technology Council</b> do Greenpeace Internacional, onde decidíamos quais ferramentas a organização adotava, escrevíamos as diretrizes (de IA e de outros temas) e discutíamos para onde a tecnologia estava indo – as diretrizes de governança de IA saíram desse trabalho</li>
+            <li>Participei do <b>Technology Council</b> do Greenpeace Internacional, que definia a <b>contratação e a adoção de ferramentas</b> e as <b>diretrizes</b> de uso (de IA e de outros temas) e discutia a implementação de novas tecnologias em todos os escritórios do Greenpeace</li>
             <li>Liderança da avaliação de maturidade digital alinhada a padrões globais</li>
           </ul>
           

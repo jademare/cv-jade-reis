@@ -134,6 +134,11 @@
   .about p{font-size:16px;color:#12365f;margin:0 0 14px}
   .about p b{color:var(--navy);font-weight:600}
   .about .lead{font-size:18px;color:var(--navy);font-weight:500;line-height:1.55}
+  .about .hoje-h{margin:0 0 4px}
+  .about .hoje{list-style:none;margin:0 0 14px;padding:0}
+  .about .hoje li{position:relative;padding-left:18px;font-size:16px;color:#12365f;margin:6px 0;line-height:1.55}
+  .about .hoje li::before{content:"";position:absolute;left:3px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--coral)}
+  .about .hoje li b{color:var(--navy);font-weight:600}
   .about .triangulo{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
   .about .triangulo .t{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--sec);font-weight:500}
 
@@ -220,6 +225,7 @@
       .wrap{padding:0 4px}
       /* about */
       .about p{margin:0 0 8px}
+      .about .hoje li{margin:3px 0;padding-left:14px;line-height:1.4}
       .about .triangulo{margin-top:8px;gap:5px}
       .about .triangulo .t{padding:2px 8px}
       /* experiencia timeline */
@@ -274,7 +280,7 @@
       </div>
       <div class="text">
         <h1>Jade Reis</h1>
-        <p class="role">Data &amp; AI Product Manager · Data Strategy · Analytics · Product Management</p>
+        <p class="role">Data &amp; AI Product Manager · Data Strategy &amp; Analytics · AI Governance · Product Management</p>
         <p class="tagline">Founder @ Maré Consultoria · Ex-Head of Digital Transformation @ Greenpeace Brazil</p>
         <div class="chip-line">
           <a class="chip" href="mailto:jade@mareconsult.pro"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#D63F28" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>jade@mareconsult.pro</a>
@@ -293,11 +299,17 @@
       <p class="lead">I'm a <b>data &amp; AI product manager</b> and founder of <b>Maré Consultoria</b>, where I help companies and organizations connect <b>data, people, and processes</b>.</p>
       <p>My take is simple: information becomes a decision when the data is clean, the team aligned, and the product built for the people who use it. In practice that means <b>data strategy</b>, <b>analytics</b>, and <b>product management</b> – plus <b>facilitation</b> when the conversation is the bottleneck.</p>
       
+      <p class="hoje-h"><b>Right now:</b></p>
+      <ul class="hoje">
+        <li>with <b>ASK-AR</b>, I'm building a <b>dashboard and urban mobility analyses using Brazil's 2022 Census data</b> for the <b>VamoJuntas!</b> project</li>
+        <li>I published <a href="https://mareconsult.pro/estudos/seguranca-modelos-de-ia/en/"><b>"Who evaluates AI model safety?"</b></a>, a critical reading of what Anthropic, the UK AISI and METR measure, and of Brazil's AI bill (PL 2338) (Dec 2026)</li>
+        <li>I teach data journalism workshops: the <b>R bootcamp at Abraji</b> (2025 and 2026) and a workshop for <b>Agência Pública's journalism course</b> (2026)</li>
+      </ul>
       <p class="i18n-inline">I spent <b>nearly 7 years at Greenpeace Brazil</b>, where I was <b>invited by the Executive Director</b> to build the <b>Digital Transformation team (Data &amp; CRM)</b> from scratch and led it for nearly 3 years. I built a team of 5 senior professionals, launched the organization's first Executive Dashboard, and sat on Greenpeace International's Technology Council. Before that, a journalist (UNESP) with stints at Tecnoblog and OneDayTesting. I'm a certified <b>tidyverse</b> instructor by RStudio/Posit and co-organizer of <b>R-Ladies São Paulo</b>.</p>
       <p>My path: <b>journalism (UNESP)</b> → <b>digital campaigns</b> → <b>data &amp; analytics</b> → <b>product &amp; data leadership</b>.</p>
       <p>Based in <b>São Paulo</b>, working remotely with teams worldwide (<b>PT/EN</b>). Open to senior opportunities in <b>Data, AI, and Product</b> – and to consulting projects through Maré. If your challenge involves data, product, or hard conversations, let's talk.</p>
       <div class="triangulo" id="about-tags">
-        <span class="t">Product Management</span><span class="t">Data Strategy</span><span class="t">Analytics</span><span class="t">SQL</span><span class="t">Python</span><span class="t">dbt</span><span class="t">GCP</span><span class="t">AI agents</span><span class="t">OKRs</span><span class="t">Facilitation</span><span class="t">LGPD</span>
+        <span class="t">Product Management</span><span class="t">Data Strategy</span><span class="t">Analytics</span><span class="t">AI Product Management</span><span class="t">Team Leadership</span><span class="t">AI Governance</span><span class="t">SQL</span><span class="t">Python</span><span class="t">dbt</span><span class="t">GCP</span><span class="t">AI agent workflows</span><span class="t">OKRs</span><span class="t">Facilitation</span><span class="t">LGPD</span>
       </div>
     </section>
 
@@ -314,9 +326,15 @@
           <p><b>Three integrated fronts</b> – more powerful together, available separately:</p>
           
           <ul class="i18n-inline">
-            <li><b>Connecting data and people</b>: data only matters when it becomes understood information that reaches those who decide – and now, those who design what AI agents decide. Data products, governance, diagnosis &amp; maturity, literacy.</li>
+            <li><b>Connecting data and people</b>: data only matters when it becomes understood information that reaches those who decide – and now, those who design what AI agents decide. Data products, governance, diagnosis &amp; maturity, design and review of AI agent workflows, AI guidelines &amp; ethics, literacy.</li>
             <li><b>Facilitating conversations</b>: a good meeting moves toward the decision. I design conversations that end with a decision, an owner, and a deadline – and what comes after change. Planning, decision workshops, stakeholder alignment.</li>
             <li><b>Managing projects and products</b>: scope that moves, delivery that happens. Audience research, roadmap &amp; OKR prioritization, full project management, and team development support.</li>
+          </ul>
+          <p><b>Projects:</b></p>
+          <ul>
+            <li><b>Dashboard and urban mobility analyses using Brazil's 2022 Census data</b> for the VamoJuntas! project, with ASK-AR</li>
+            <li><b>Analysis "Who evaluates AI model safety?"</b>: a critical reading of three public safety evaluations (Anthropic, UK AISI, METR) and Brazil's AI bill (PL 2338)</li>
+            <li><b>Data journalism workshops</b>: R bootcamp at Abraji's investigative journalism congress (2025 and 2026) and a workshop for Agência Pública's journalism course (2026)</li>
           </ul>
         </article>
         <!-- Sabbatical -->
@@ -340,7 +358,7 @@
             <li><b>Identified and corrected miscalculations in Fundraising KPIs (Salesforce)</b>, improving the accuracy of lead assessments – leading to stronger strategies</li>
             <li><b>People development</b>: personal OKR-aligned goals, development plans, and feedback conversations</li>
             <li><b>DPO for 1.5 years</b> (consolidated LGPD roadmap, later handed to legal) and <b>3 approved international funding proposals</b></li>
-            <li>Sat on Greenpeace International's <b>Technology Council</b>, where we decided which tools the organization adopted, wrote the guidelines that came with them (on AI and beyond), and discussed where technology was heading – our AI governance guidelines came out of that work</li>
+            <li>Sat on Greenpeace International's <b>Technology Council</b>, which set <b>tool procurement and adoption</b> and the <b>usage guidelines</b> (on AI and other topics) and discussed rolling out new technologies across all Greenpeace offices</li>
             <li>Led the digital maturity assessment aligned with global standards</li>
           </ul>
         </article>
